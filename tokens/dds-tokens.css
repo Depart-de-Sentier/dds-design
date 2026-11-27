@@ -1,0 +1,73 @@
+/* Départ de Sentier design tokens. GENERATED from tokens/tokens.json by tokens/build_css.py. Do not edit by hand. */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+:root {
+  /* color */
+  --color-primary: #3C5343;
+  --color-surface: #F0EBE1;
+  --color-accent: #84AE99;
+  --color-text: #2B2B2B;
+  --color-green-700: #2D3F33;
+  --color-green-500: #4A6652;
+  --color-sage-600: #6D9886;
+  --color-white: #FFFFFF;
+  --color-surface-subtle: #E8E6D9;
+  --color-surface-muted: #E0DED1;
+  --color-border: #D4D2C5;
+  --color-text-muted: #555555;
+  --color-text-on-dark: #FFFFFF;
+  --color-text-on-dark-muted: rgba(255,255,255,0.92);
+  /* font */
+  --font-sans: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  /* text */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3rem;
+  /* leading */
+  --leading-tight: 1.2;
+  --leading-snug: 1.3;
+  --leading-body: 1.7;
+  --leading-relaxed: 1.8;
+  /* tracking */
+  --tracking-tight: -0.02em;
+  --tracking-snug: -0.01em;
+  --tracking-wide: 0.05em;
+  /* space */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  /* radius */
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-md: 12px;
+  --radius-pill: 9999px;
+  /* shadow */
+  --shadow-sm: 0 2px 12px rgba(60,83,67,0.06);
+  --shadow-md: 0 4px 16px rgba(60,83,67,0.08);
+  --shadow-lg: 0 8px 24px rgba(60,83,67,0.15);
+  /* transition */
+  --transition: 0.2s ease;
+  --transition-slow: 0.3s ease;
+  --transition-ease-out: cubic-bezier(0.22,1,0.36,1);
+  /* layout */
+  --layout-max-width: 1080px;
+  --layout-side-padding: 40px;
+  /* legacy aliases (dds.css) */
+  --color-dark-green: var(--color-primary);
+  --color-beige: var(--color-surface);
+  --color-sage: var(--color-accent);
+  --color-charcoal: var(--color-text);
+}
